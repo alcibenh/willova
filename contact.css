@@ -1,0 +1,289 @@
+/* ================= GLOBAL ================= */
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background: #f7f7f7;
+    overflow-x:hidden;
+}
+
+.container {
+    max-width:1200px;
+    width:90%;
+    margin:auto;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+/* ================= HEADER ================= */
+
+header {
+    background: white;
+    padding: 20px 0;
+}
+
+.nav {
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+nav ul {
+    display:flex;
+    list-style:none;
+    gap:25px;
+    padding:0;
+    margin:0;
+}
+
+nav a {
+    text-decoration:none;
+    color:#444;
+}
+
+nav a:hover {
+    color:#ff2f8e;
+}
+
+.active a {
+    background:#ff6b6b;
+    color:white;
+    padding:8px 18px;
+    border-radius:20px;
+}
+
+.social a {
+    margin-left:15px;
+    color:#333;
+    font-size:18px;
+}
+
+/* ================= HEADING ================= */
+
+.contact-heading{
+text-align:center;
+padding:60px 20px;
+}
+
+.contact-heading h1{
+font-size:36px;
+margin-bottom:10px;
+}
+
+.contact-heading p{
+color:#666;
+max-width:600px;
+margin:auto;
+line-height:1.6;
+}
+
+/* ================= CONTACT CARDS ================= */
+
+.contact-cards{
+max-width:900px;
+width:90%;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:20px;
+padding:20px 0;
+}
+
+.contact-card{
+display:flex;
+align-items:center;
+padding:25px;
+background:white;
+border:1px solid #ddd;
+border-radius:10px;
+text-decoration:none;
+color:black;
+transition:0.3s;
+}
+
+.contact-card .icon{
+font-size:30px;
+margin-right:20px;
+color:#ff4d8d;
+}
+
+.contact-card:hover{
+border-color:#ff4d8d;
+background:#fff0f5;
+}
+
+/* ================= LOCATION ================= */
+
+.location{
+max-width:1200px;
+width:90%;
+margin:auto;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+padding:60px 0;
+}
+
+.map iframe{
+width:100%;
+height:250px;
+border-radius:10px;
+border:0;
+}
+
+.address{
+color:#555;
+line-height:1.6;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    margin-top:40px;
+    background:#fff;
+    padding:40px 0;
+}
+
+.footer {
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.contact a {
+    text-decoration:none;
+    color:#333;
+}
+
+.copyright {
+    text-align:center;
+    font-size:12px;
+    margin-top:20px;
+}
+
+/* ================= MENU ================= */
+
+.menu-btn{
+background:#ff6b81;
+border:none;
+color:white;
+font-size:20px;
+width:45px;
+height:45px;
+border-radius:50%;
+cursor:pointer;
+display:none;
+}
+
+.side-menu{
+position:fixed;
+top:0;
+right:-350px;
+width:320px;
+height:100%;
+background:white;
+padding:15px;
+transition:0.4s;
+z-index:1000;
+}
+
+.side-menu a{
+display:block;
+padding:15px 0;
+border-bottom:1px solid #eee;
+text-decoration:none;
+color:#333;
+font-size:18px;
+}
+
+.side-menu a:hover{
+color:#ff2f8e;
+}
+
+.menu-logo{
+font-size:28px;
+font-weight:bold;
+color:#ff2f8e;
+margin-bottom:40px;
+}
+
+.close-btn{
+position:absolute;
+top:20px;
+right:20px;
+background:none;
+border:none;
+font-size:25px;
+cursor:pointer;
+}
+
+.menu-social{
+position:absolute;
+bottom:40px;
+}
+
+.menu-social i{
+margin-right:15px;
+font-size:18px;
+}
+
+.side-menu.active{
+right:0;
+}
+
+/* ================= TABLET ================= */
+
+@media(max-width:1024px){
+
+.location{
+grid-template-columns:1fr;
+}
+
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+.desktop-menu{
+display:none;
+}
+
+.social{
+display:none;
+}
+
+.menu-btn{
+display:block;
+}
+
+.contact-heading h1{
+font-size:26px;
+}
+
+.contact-card{
+flex-direction:row;
+padding:20px;
+}
+
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media(max-width:480px){
+
+.contact-card{
+flex-direction:column;
+align-items:flex-start;
+gap:10px;
+}
+
+.contact-card .icon{
+margin-right:0;
+}
+
+}
